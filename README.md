@@ -91,9 +91,9 @@ pip install -r requirements.txt
 ### Configure Azure credentials
 Set the following environment variables:
 ```bash
-export AZURE_STORAGE_ACCOUNT_NAME=your_account_name
-export AZURE_STORAGE_ACCOUNT_KEY=your_account_key
-export AZURE_CONTAINER_NAME=your_container_name
+export AZURE_STORAGE_ACCOUNT_NAME=your_account_name***
+export AZURE_STORAGE_ACCOUNT_KEY=your_account_key***
+export AZURE_CONTAINER_NAME=your_container_name***
 ```
 
 ### Start Airflow
