@@ -1,0 +1,11 @@
+record_id,date,department,amount,status,region
+1,2024-01-01,Finance,1200.50,active,North
+2,2024-01-01,HR,340.00,inactive,South
+3,2024-01-02,Operations,875.25,active,East
+4,2024-01-02,Finance,2200.00,pending,West
+5,2024-01-03,HR,150.75,active,North
+6,2024-01-03,Operations,990.00,closed,South
+7,2024-01-04,Finance,450.00,active,East
+8,2024-01-04,HR,3100.50,active,West
+9,2024-01-05,Operations,670.00,inactive,North
+10,2024-01-05,Finance,1800.00,active,South
